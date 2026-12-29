@@ -9,7 +9,7 @@
 
 # ⚡ Let's Connect
 
-- 🌱 **Currently learning:** Java 
+- 🌱 **Currently learning:** lstm prediction models 
 - ⚡ **Fun fact:** I laugh a lot when I'm stressed!
 - 📫 **Reach me at:** www.linkedin.com/in/soh-swee-min-a92b27295
 
